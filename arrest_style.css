@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #000;
+}
+
+.warrant-container {
+    position: relative; /* Penting untuk posisi absolut logo */
+    max-width: 850px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 40px;
+    border: 2px solid #333;
+}
+
+.header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 30px;
+    min-height: 80px;
+}
+
+.header-center h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.county-text {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.warrant-title {
+    margin-bottom: 20px;
+}
+
+.border-box {
+    border: 1px solid #000;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.input-line-box {
+    border: 1px solid #999;
+    padding: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.input-no-border {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    font-family: inherit;
+    padding: 2px;
+}
+
+.flex-row {
+    display: flex;
+    width: 100%;
+}
+
+.flex-1 { flex: 1; }
+.flex-2 { flex: 2; }
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-text {
+    text-align: justify;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #000;
+    margin: 15px 0;
+}
+
+.checkbox-group label, .bail-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.center-text { text-align: center; }
+.italic { font-style: italic; }
+.small-text { font-size: 11px; }
+.mt-10 { margin-top: 10px; }
+.mt-15 { margin-top: 15px; }
+
+.footer-info {
+    margin-top: 30px;
+}
+
+textarea {
+    resize: none;
+}
+
+@media print {
+    body { background-color: #fff; padding: 0; }
+    .warrant-container { border: none; box-shadow: none; width: 100%; }
+}
+
+.input_Pcode {
+    font-size: 10px;
+}
+.input_Pcode2 {
+    font-size: 12px;
+}
+
+.seal-container {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.export-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#btn-export {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btn-export:hover {
+    background: #219150;
+}
+
+/* Sembunyikan tombol saat print atau saat di-capture html2canvas (jika perlu) */
+@media print {
+    .no-print { display: none; }
+}
